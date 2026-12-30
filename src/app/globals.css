@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #fbf6ec;
+    color: #2a1a10;
+    scroll-behavior: auto;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #fbf6ec;
+    color: #2a1a10;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(216, 166, 50, 0.28);
+    color: #2a1a10;
+  }
+}
+
+/* Rich honey-gold shimmer text for light luxury surfaces */
+.text-gold-shimmer {
+  background: linear-gradient(
+    120deg,
+    #8b1d20 0%,
+    #c38614 30%,
+    #d99b1e 52%,
+    #8b1d20 78%,
+    #b67b10 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: goldShimmer 7s linear infinite;
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 220% center;
+  }
+}
+
+/* Luxury glass panels */
+.glass-obsidian {
+  background: rgba(255, 252, 245, 0.86);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(195, 138, 26, 0.28);
+}
+
+.glass-ivory {
+  background: rgba(255, 253, 248, 0.85);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(61, 40, 24, 0.1);
+}
+
+/* Subtle architectural warm linen grain */
+.grain-overlay {
+  pointer-events: none;
+  background-image: radial-gradient(rgba(168, 118, 20, 0.06) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Thin gold hairline */
+.gold-rule {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(200, 142, 26, 0.45), transparent);
+}
+
+/* Lenis smooth scroll helpers */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Custom warm gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f3ead8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d8a632, #a87414);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #b88116, #8b1d20);
+}
+
+/* Marquee animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
