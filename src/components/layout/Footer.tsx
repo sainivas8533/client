@@ -12,9 +12,9 @@ export default function Footer() {
       <div className="pointer-events-none absolute -top-36 left-1/2 h-72 w-[820px] -translate-x-1/2 rounded-full bg-gold-400/15 blur-[110px]" />
 
       <div className="relative mx-auto max-w-[1320px] px-5 sm:px-8 pt-20 pb-12">
-        <div className="grid gap-12 lg:grid-cols-12">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-12">
           {/* Brand column */}
-          <div className="lg:col-span-5">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link href="/" className="inline-flex items-center gap-3.5">
               <div className="relative h-12 w-12 overflow-hidden rounded-full border-2 border-gold-300/70 shadow-gold">
                 <Image
@@ -52,19 +52,50 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Navigation */}
-          <div className="lg:col-span-3">
+          {/* Quick links / Navigation */}
+          <div className="lg:col-span-2">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.26em] text-gold-300">
-              Explore
+              Quick Links
             </h3>
             <ul className="mt-5 space-y-3 text-sm text-ivory-200/85">
               {[
-                { href: '/products', label: 'Product Catalogue' },
-                { href: '/oil-lab', label: 'Oil Transparency Lab' },
-                { href: '/oil-planner', label: 'Smart Kitchen Planner' },
-                { href: '/gallery', label: 'Real Mill Gallery' },
-                { href: '/wholesale', label: 'Wholesale & Distributors' },
-                { href: '/about', label: 'Our 20-Year Story' },
+                { href: '/', label: 'Home' },
+                { href: '/products', label: 'Shop All Packs' },
+                { href: '/know-your-oil', label: 'Know Your Oil' },
+                { href: '/oil-lab', label: 'Oil Lab' },
+                { href: '/oil-planner', label: 'Kitchen Planner' },
+                { href: '/gallery', label: 'Mill Gallery' },
+                { href: '/wholesale', label: 'Wholesale' },
+                { href: '/about', label: 'Our Story' },
+              ].map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className="inline-flex items-center gap-1.5 transition hover:text-gold-200"
+                  >
+                    {item.label}
+                    <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Customer Care */}
+          <div className="lg:col-span-3">
+            <h3 className="text-[11px] font-semibold uppercase tracking-[0.26em] text-gold-300">
+              Customer Care
+            </h3>
+            <ul className="mt-5 space-y-3 text-sm text-ivory-200/85">
+              {[
+                { href: '/policies/faq', label: 'FAQ' },
+                { href: '/policies/shipping', label: 'Shipping Policy' },
+                { href: '/policies/refund', label: 'Refund Policy' },
+                { href: '/policies/cancellation', label: 'Cancellation Policy' },
+                { href: '/policies/privacy', label: 'Privacy Policy' },
+                { href: '/policies/terms', label: 'Terms of Service' },
+                { href: '/contact', label: 'Contact Information' },
+                { href: '/policies/purity', label: 'Purity & Mill Guarantee' },
               ].map((item) => (
                 <li key={item.href}>
                   <Link
@@ -80,7 +111,7 @@ export default function Footer() {
           </div>
 
           {/* Contact */}
-          <div className="lg:col-span-4">
+          <div className="sm:col-span-2 lg:col-span-3">
             <h3 className="text-[11px] font-semibold uppercase tracking-[0.26em] text-gold-300">
               Visit & Connect
             </h3>
