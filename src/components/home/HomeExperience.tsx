@@ -68,24 +68,24 @@ export default function HomeExperience() {
       {/* ================================================================
           HERO — SUNLIT IVORY, HONEY GOLD & REAL OIL POUR
           ================================================================ */}
-      <section className="relative min-h-[100svh] w-full overflow-hidden bg-[#FBF6EC] pt-28 pb-16 lg:pt-32 lg:pb-20 flex items-center">
+      <section className="relative min-h-[auto] lg:min-h-[100svh] w-full overflow-hidden bg-[#FBF6EC] pt-24 pb-12 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-20 flex items-center">
         {/* Live GLSL sunlit champagne & honey-gold silk shader backdrop */}
         <MoltenGoldShaderBg className="opacity-90" />
         <div className="grain-overlay absolute inset-0" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#FBF6EC] to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-20 sm:h-28 bg-gradient-to-t from-[#FBF6EC] to-transparent" />
 
-        <div className="relative z-10 mx-auto w-full max-w-[1340px] px-5 sm:px-8">
-          <div className="grid items-center gap-12 lg:grid-cols-12">
+        <div className="relative z-10 mx-auto w-full max-w-[1340px] px-4 sm:px-6 lg:px-8">
+          <div className="grid items-center gap-8 sm:gap-10 lg:gap-12 lg:grid-cols-12">
             {/* Editorial Copy */}
             <div className="lg:col-span-6">
               <motion.div
-                initial={{ opacity: 0, y: 18 }}
+                initial={{ opacity: 0, y: 14 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                className="inline-flex items-center gap-2.5 rounded-full border border-gold-400/50 bg-ivory-50/85 px-4 py-1.5 shadow-sm backdrop-blur-md"
+                transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                className="inline-flex items-center gap-2 rounded-full border border-gold-400/50 bg-ivory-50/85 px-3 py-1 sm:px-4 sm:py-1.5 shadow-sm backdrop-blur-md"
               >
-                <span className="h-2 w-2 rounded-full bg-crimson-600 shadow-[0_0_8px_rgba(139,29,32,0.5)]" />
-                <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-crimson-700">
+                <span className="h-1.5 w-1.5 sm:h-2 sm:w-2 rounded-full bg-crimson-600 shadow-[0_0_8px_rgba(139,29,32,0.5)]" />
+                <span className="text-[9.5px] sm:text-[11px] font-bold uppercase tracking-[0.18em] sm:tracking-[0.22em] text-crimson-700">
                   {lang === 'te'
                     ? '20 ఏళ్ల వేరుశనగ నూనె తయారీ అనుభవం'
                     : '20 Years of Groundnut Oil Heritage'}
@@ -93,10 +93,10 @@ export default function HomeExperience() {
               </motion.div>
 
               <motion.h1
-                initial={{ opacity: 0, y: 26 }}
+                initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.85, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-                className="mt-6 font-display text-[clamp(2.85rem,5.8vw,5.25rem)] font-semibold leading-[1.03] tracking-tight text-[#2A1A10]"
+                transition={{ duration: 0.8, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+                className="mt-4 sm:mt-6 font-display text-[2.25rem] sm:text-5xl lg:text-[4.85rem] font-semibold leading-[1.06] sm:leading-[1.03] tracking-tight text-[#2A1A10]"
               >
                 {lang === 'te' ? (
                   <>
@@ -159,33 +159,33 @@ export default function HomeExperience() {
 
               {/* Editorial Stats */}
               <motion.div
-                initial={{ opacity: 0, y: 20 }}
+                initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.85, delay: 0.42, ease: [0.22, 1, 0.36, 1] }}
-                className="mt-12 grid max-w-lg grid-cols-3 gap-6 border-t border-gold-500/30 pt-7"
+                transition={{ duration: 0.8, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                className="mt-7 sm:mt-11 grid max-w-md sm:max-w-lg grid-cols-3 gap-3 sm:gap-6 border-t border-gold-500/30 pt-5 sm:pt-7"
               >
                 <div>
-                  <p className="font-display text-3xl sm:text-4xl font-semibold text-crimson-700">
+                  <p className="font-display text-2xl sm:text-4xl font-semibold text-crimson-700">
                     20+
                   </p>
-                  <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6B4A33]">
+                  <p className="mt-0.5 text-[9.5px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#6B4A33]">
                     Years Legacy
                   </p>
                 </div>
                 <div>
-                  <p className="font-display text-3xl sm:text-4xl font-semibold text-crimson-700">
+                  <p className="font-display text-2xl sm:text-4xl font-semibold text-crimson-700">
                     ₹140
                   </p>
-                  <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6B4A33]">
-                    500ml Pack
+                  <p className="mt-0.5 text-[9.5px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#6B4A33]">
+                    500ml Packet
                   </p>
                 </div>
                 <div>
-                  <p className="font-display text-3xl sm:text-4xl font-semibold text-crimson-700">
-                    06
+                  <p className="font-display text-2xl sm:text-4xl font-semibold text-crimson-700">
+                    08
                   </p>
-                  <p className="mt-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#6B4A33]">
-                    Pack Sizes
+                  <p className="mt-0.5 text-[9.5px] sm:text-[11px] font-semibold uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#6B4A33]">
+                    Pack Options
                   </p>
                 </div>
               </motion.div>
@@ -327,31 +327,31 @@ export default function HomeExperience() {
       {/* ================================================================
           SHOP BY COLLECTION
           ================================================================ */}
-      <section className="bg-[#FBF6EC] py-24 sm:py-28">
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
+      <section className="bg-[#FBF6EC] py-14 sm:py-24 lg:py-28">
+        <div className="mx-auto max-w-[1320px] px-3.5 sm:px-6 lg:px-8">
           <Reveal className="flex flex-col items-center text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-gold-600">
+            <p className="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-gold-600">
               Shop By Collection
             </p>
-            <h2 className="mt-3 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-obsidian-900">
+            <h2 className="mt-2 sm:mt-3 font-display text-2xl sm:text-4xl lg:text-6xl font-semibold tracking-tight text-obsidian-900">
               Crafted For <em className="italic text-crimson-600">Every Kitchen</em>
             </h2>
-            <p className="mt-4 max-w-2xl text-sm sm:text-base text-[#5C402D]">
-              Transparent pricing based on 500ml = ₹140 and 1 Litre / 1 KG = ₹280. Available in bottles, cans, tins, and pouches.
+            <p className="mt-2.5 sm:mt-4 max-w-2xl text-xs sm:text-base text-[#5C402D]">
+              Packets (500ml, 1 KG, 2 KG), bottles (1L, 2L), handle cans (5L), and bulk tins (15 KG).
             </p>
           </Reveal>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 sm:mt-14 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {[
-              { title: 'Retail Packs', sub: '500ml (₹140) & 1 Litre (₹280)', href: '/products?cat=retail', img: '/images/products/500ml.jpg' },
-              { title: 'Family Cans', sub: '2 Litre & 5 Litre Handle Cans', href: '/products?cat=family', img: '/images/products/5l.jpg' },
-              { title: 'Wholesale Tins', sub: '15 Litre & 15 KG Bulk Tins', href: '/products?cat=bulk', img: '/images/products/15l.jpg' },
-              { title: 'Pouch Refills', sub: 'Original 1 KG Mill Pouches', href: '/gallery', img: '/images/gallery/real-1kg-pouches.jpg' },
+              { title: 'Oil Packets', sub: '500ml • 1 KG • 2 KG', href: '/products?cat=retail', img: '/images/products/500ml-packet.jpg' },
+              { title: 'Bottles', sub: '1L • 2L • 3L Bottles', href: '/products?cat=retail', img: '/images/products/3l-bottle.jpg' },
+              { title: 'Family Cans', sub: '5 Litre Handle Can', href: '/products?cat=family', img: '/images/products/5l-authentic.jpg' },
+              { title: 'Wholesale Tin', sub: '15 KG Bulk Tin', href: '/products?cat=bulk', img: '/images/products/15kg-authentic.jpg' },
             ].map((col, idx) => (
-              <Reveal key={col.title} delay={idx * 0.08}>
+              <Reveal key={col.title} delay={idx * 0.06}>
                 <Link
                   href={col.href}
-                  className="group relative block aspect-[4/5] overflow-hidden rounded-3xl border border-gold-400/20 shadow-[0_20px_50px_-20px_rgba(61,40,24,0.22)]"
+                  className="group relative block aspect-[3/4] sm:aspect-[4/5] overflow-hidden rounded-2xl sm:rounded-3xl border border-gold-400/20 shadow-[0_14px_38px_-18px_rgba(61,40,24,0.22)]"
                 >
                   <Image
                     src={col.img}
@@ -359,11 +359,11 @@ export default function HomeExperience() {
                     fill
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#2a1a10]/88 via-[#2a1a10]/20 to-transparent" />
-                  <div className="absolute inset-x-0 bottom-0 p-6 text-ivory-50">
-                    <h3 className="font-display text-2xl font-semibold">{col.title}</h3>
-                    <p className="mt-1 text-xs text-gold-200">{col.sub}</p>
-                    <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-ivory-50 group-hover:text-gold-200">
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#2a1a10]/90 via-[#2a1a10]/20 to-transparent" />
+                  <div className="absolute inset-x-0 bottom-0 p-3.5 sm:p-6 text-ivory-50">
+                    <h3 className="font-display text-base sm:text-2xl font-semibold leading-tight">{col.title}</h3>
+                    <p className="mt-0.5 sm:mt-1 text-[10.5px] sm:text-xs text-gold-200">{col.sub}</p>
+                    <span className="mt-2 sm:mt-4 hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-ivory-50 group-hover:text-gold-200">
                       Explore
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </span>
@@ -376,34 +376,34 @@ export default function HomeExperience() {
       </section>
 
       {/* ================================================================
-          SIGNATURE 6-SIZE PRODUCT SHOWCASE
+          SIGNATURE 8-PACK PRODUCT SHOWCASE
           ================================================================ */}
-      <section className="bg-[#F4EAD7] py-24 sm:py-28 border-y border-gold-400/25">
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
-          <Reveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+      <section className="bg-[#F4EAD7] py-14 sm:py-24 lg:py-28 border-y border-gold-400/25">
+        <div className="mx-auto max-w-[1320px] px-3.5 sm:px-6 lg:px-8">
+          <Reveal className="flex flex-col justify-between gap-4 sm:gap-6 lg:flex-row lg:items-end">
             <div>
-              <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-gold-600">
+              <p className="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-gold-600">
                 Our Product Range
               </p>
-              <h2 className="mt-3 font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-obsidian-900">
-                Pure Oil <em className="italic text-crimson-600">in Six Sizes</em>
+              <h2 className="mt-2 sm:mt-3 font-display text-2xl sm:text-4xl lg:text-6xl font-semibold tracking-tight text-obsidian-900">
+                Pure Oil <em className="italic text-crimson-600">in Eight Packs</em>
               </h2>
-              <p className="mt-4 max-w-xl text-sm sm:text-base text-[#5C402D]">
-                Pressed and filtered in our own Karimnagar mill. Additional delivery charges apply; bulk wholesale rates available on direct enquiry.
+              <p className="mt-2.5 sm:mt-4 max-w-xl text-xs sm:text-base text-[#5C402D]">
+                Pressed and double-filtered in our Karimnagar mill — packets, bottles, cans & 15 KG wholesale tins.
               </p>
             </div>
             <Link
               href="/products"
-              className="inline-flex w-fit items-center gap-2 rounded-full border border-obsidian-700/20 bg-ivory-50 px-6 py-3 text-sm font-semibold text-obsidian-900 shadow-sm transition hover:border-crimson-600 hover:text-crimson-700"
+              className="inline-flex w-fit items-center gap-2 rounded-full border border-obsidian-700/20 bg-ivory-50 px-5 py-2.5 sm:px-6 sm:py-3 text-xs sm:text-sm font-semibold text-obsidian-900 shadow-sm transition hover:border-crimson-600 hover:text-crimson-700"
             >
               View Full Catalogue
               <ArrowRight className="h-4 w-4" />
             </Link>
           </Reveal>
 
-          <div className="mt-14 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-8 sm:mt-14 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
             {products.map((product, idx) => (
-              <Reveal key={product.id} delay={idx * 0.06}>
+              <Reveal key={product.id} delay={idx * 0.04}>
                 <ProductCard product={product} variant="light" />
               </Reveal>
             ))}
@@ -723,32 +723,32 @@ export default function HomeExperience() {
       {/* ================================================================
           PACKAGING SHOWCASE
           ================================================================ */}
-      <section className="bg-[#F4EAD7] py-24 border-y border-gold-400/20">
-        <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
+      <section className="bg-[#F4EAD7] py-14 sm:py-24 border-y border-gold-400/20">
+        <div className="mx-auto max-w-[1320px] px-3.5 sm:px-6 lg:px-8">
           <Reveal className="text-center">
-            <p className="text-[11px] font-bold uppercase tracking-[0.28em] text-gold-600">
+            <p className="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-gold-600">
               Packaging Options
             </p>
-            <h2 className="mt-3 font-display text-4xl sm:text-5xl font-semibold text-obsidian-900">
+            <h2 className="mt-2 sm:mt-3 font-display text-2xl sm:text-4xl lg:text-5xl font-semibold text-obsidian-900">
               Packaged For <em className="italic text-crimson-600">Every Requirement</em>
             </h2>
           </Reveal>
 
-          <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-8 sm:mt-14 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {PACKAGING.map((pkg, idx) => (
-              <Reveal key={pkg.name} delay={idx * 0.06}>
-                <div className="overflow-hidden rounded-3xl border border-gold-400/25 bg-ivory-50 shadow-sm">
-                  <div className="relative aspect-[4/3] overflow-hidden">
+              <Reveal key={pkg.name} delay={idx * 0.05}>
+                <div className="overflow-hidden rounded-2xl sm:rounded-3xl border border-gold-400/25 bg-ivory-50 shadow-sm">
+                  <div className="relative aspect-square sm:aspect-[4/3] overflow-hidden">
                     <Image src={pkg.image} alt={pkg.name} fill className="object-cover" />
                   </div>
-                  <div className="p-5">
-                    <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-600">
+                  <div className="p-3 sm:p-5">
+                    <span className="text-[9.5px] sm:text-[11px] font-bold uppercase tracking-[0.14em] sm:tracking-[0.2em] text-gold-600">
                       {pkg.sizes}
                     </span>
-                    <h3 className="mt-1 font-display text-2xl font-semibold text-obsidian-900">
+                    <h3 className="mt-1 font-display text-base sm:text-2xl font-semibold text-obsidian-900">
                       {pkg.name}
                     </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#5C402D]">{pkg.desc}</p>
+                    <p className="mt-1.5 hidden sm:block text-xs leading-relaxed text-[#5C402D]">{pkg.desc}</p>
                   </div>
                 </div>
               </Reveal>
@@ -775,7 +775,7 @@ export default function HomeExperience() {
                     Looking to Stock Laxmi Oil Mill?
                   </h2>
                   <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-ivory-100/85">
-                    We supply filtered groundnut oil in bottles, cans, tins, and pouches — including 15 Litre and 15 KG bulk tins for retailers, hotels, and distributors across India.
+                    We supply filtered groundnut oil in packets, bottles, cans, and 15 KG bulk tins for retailers, hotels, and distributors across India.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-2.5">
                     {['500ml – 15 KG', 'Bulk Supply Rates', 'Distributor Partnerships', 'Pan-India Dispatch'].map((p) => (

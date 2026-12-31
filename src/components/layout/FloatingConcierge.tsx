@@ -36,7 +36,7 @@ export default function FloatingConcierge() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="group fixed bottom-6 right-6 z-40 inline-flex items-center gap-2.5 rounded-full border border-gold-300/35 bg-[#1b6e3e] px-4 py-3 text-sm font-semibold text-white shadow-[0_14px_38px_-10px_rgba(27,110,62,0.7)] transition duration-300 hover:scale-105 hover:bg-[#175e35]"
+        className="group fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex h-12 w-12 sm:h-auto sm:w-auto items-center justify-center gap-2 rounded-full border border-gold-300/40 bg-[#1b6e3e] sm:px-4 sm:py-3 text-sm font-semibold text-white shadow-[0_14px_38px_-10px_rgba(27,110,62,0.7)] transition duration-300 hover:scale-105 hover:bg-[#175e35]"
       >
         <MessageCircle className="h-5 w-5" />
         <span className="hidden sm:inline">Order on WhatsApp</span>

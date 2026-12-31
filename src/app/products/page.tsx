@@ -9,10 +9,10 @@ import { Reveal } from '@/components/motion/Reveal';
 import ProductCard from '@/components/ui/ProductCard';
 
 const TABS = [
-  { id: 'all', label: 'All Sizes (6)' },
+  { id: 'all', label: 'All Packs (8)' },
   { id: 'retail', label: 'Retail Packs' },
-  { id: 'family', label: 'Family Cans' },
-  { id: 'bulk', label: 'Wholesale Tins' },
+  { id: 'family', label: 'Family Packs' },
+  { id: 'bulk', label: '15 KG Tin' },
 ] as const;
 
 function ProductsContent() {
@@ -29,17 +29,17 @@ function ProductsContent() {
   );
 
   return (
-    <div className="min-h-screen bg-[#FBF6EC] text-[#2A1A10] pt-32 pb-28">
-      <div className="mx-auto max-w-[1320px] px-5 sm:px-8">
+    <div className="min-h-screen bg-[#FBF6EC] text-[#2A1A10] pt-24 sm:pt-32 pb-20 sm:pb-28">
+      <div className="mx-auto max-w-[1320px] px-3.5 sm:px-6 lg:px-8">
         <Reveal className="max-w-3xl">
-          <p className="text-[11px] font-bold uppercase tracking-[0.3em] text-crimson-600">
+          <p className="text-[10.5px] sm:text-[11px] font-bold uppercase tracking-[0.26em] text-crimson-600">
             Direct From Karimnagar Mill
           </p>
-          <h1 className="mt-4 font-display text-5xl sm:text-6xl font-semibold tracking-tight">
+          <h1 className="mt-2.5 sm:mt-4 font-display text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight">
             Product <em className="italic text-gold-shimmer">Catalogue</em>
           </h1>
-          <p className="mt-5 text-base leading-relaxed text-[#5C402D]">
-            Transparent pricing calculated from ₹140 per 500ml (₹280 per 1 Litre / 1 KG). Available in bottles, cans, tins, and pouches for retail, wholesale, and pan-India dispatch.
+          <p className="mt-3 sm:mt-5 text-sm sm:text-base leading-relaxed text-[#5C402D]">
+            Packets (500ml, 1 KG, 2 KG), bottles (1L, 2L), handle cans (5L), and bulk tins (15 KG). Based on ₹140 / 500ml (₹280 / 1L or 1 KG).
           </p>
         </Reveal>
 
@@ -93,15 +93,15 @@ function ProductsContent() {
           })}
         </div>
 
-        {/* Grid */}
-        <div className="mt-10 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+        {/* Grid — sleek 2-col on mobile, 3-col on tablet, 4-col on desktop */}
+        <div className="mt-7 sm:mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
           {filtered.map((product) => (
             <motion.div
               key={product.id}
               layout
-              initial={{ opacity: 0, y: 18 }}
+              initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.45 }}
+              transition={{ duration: 0.4 }}
             >
               <ProductCard product={product} variant="light" />
             </motion.div>

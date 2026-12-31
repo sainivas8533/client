@@ -18,10 +18,10 @@ export default function OilPlannerPage() {
   }, [familySize, cookingLevel]);
 
   const recommendation = useMemo(() => {
-    if (monthlyLitres >= 12) return { product: PRODUCTS.find((p) => p.id === '15l')!, qty: 1 };
-    if (monthlyLitres >= 4.5) return { product: PRODUCTS.find((p) => p.id === '5l')!, qty: monthlyLitres > 7.5 ? 2 : 1 };
-    if (monthlyLitres >= 2) return { product: PRODUCTS.find((p) => p.id === '2l')!, qty: monthlyLitres > 3 ? 2 : 1 };
-    return { product: PRODUCTS.find((p) => p.id === '1l')!, qty: Math.max(1, Math.ceil(monthlyLitres)) };
+    if (monthlyLitres >= 12) return { product: PRODUCTS.find((p) => p.id === '15kg')!, qty: 1 };
+    if (monthlyLitres >= 4.5) return { product: PRODUCTS.find((p) => p.id === '5l-can')!, qty: monthlyLitres > 7.5 ? 2 : 1 };
+    if (monthlyLitres >= 2) return { product: PRODUCTS.find((p) => p.id === '2kg-packet')!, qty: monthlyLitres > 3 ? 2 : 1 };
+    return { product: PRODUCTS.find((p) => p.id === '1kg-packet')!, qty: Math.max(1, Math.ceil(monthlyLitres)) };
   }, [monthlyLitres]);
 
   const laxmiCost = recommendation.product.price * recommendation.qty;

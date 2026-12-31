@@ -51,8 +51,8 @@ export default function WholesalePage() {
 
             <ul className="mt-8 space-y-3.5 text-sm text-[#3D2818]">
               {[
-                '15 Litre & 15 KG heavy-duty wholesale tins',
-                'Retail bottles (500ml, 1L), cans (2L, 5L) & 1 KG pouches',
+                '15 KG heavy-duty wholesale tins',
+                'Retail packets (500ml, 1 KG, 2 KG), bottles (1L, 2L) & 5L cans',
                 'Consistent golden clarity & authentic groundnut aroma',
                 'Direct mill dispatch across Telangana & India',
               ].map((item) => (
@@ -135,10 +135,10 @@ export default function WholesalePage() {
                     onChange={(e) => setForm({ ...form, packType: e.target.value })}
                     className="w-full rounded-xl border border-gold-400/35 bg-[#FBF6EC] px-4 py-3 text-sm text-[#2A1A10] outline-none transition focus:border-gold-300"
                   >
-                    <option>15 Litre / 15 KG Tins</option>
-                    <option>500ml & 1L Retail Bottles</option>
-                    <option>2L & 5L Handle Cans</option>
-                    <option>1 KG Pouches</option>
+                    <option>15 KG Tins</option>
+                    <option>500ml, 1 KG & 2 KG Packets</option>
+                    <option>1L & 2L Bottles</option>
+                    <option>5L Handle Cans</option>
                     <option>Mixed Distributor Order</option>
                   </select>
                 </div>

@@ -219,11 +219,10 @@ export default function CheckoutPage() {
                 <button
                   type="button"
                   onClick={() => setDeliveryType('home_delivery')}
-                  className={`flex items-start gap-3 rounded-2xl border p-4 text-left transition ${
-                    deliveryType === 'home_delivery'
+                  className={`flex items-start gap-3 rounded-2xl border p-4 text-left transition ${deliveryType === 'home_delivery'
                       ? 'border-crimson-600 bg-crimson-600/5'
                       : 'border-obsidian-700/15 bg-[#FBF6EC]'
-                  }`}
+                    }`}
                 >
                   <Truck className="mt-0.5 h-5 w-5 text-crimson-600" />
                   <div>
@@ -235,11 +234,10 @@ export default function CheckoutPage() {
                 <button
                   type="button"
                   onClick={() => setDeliveryType('mill_pickup')}
-                  className={`flex items-start gap-3 rounded-2xl border p-4 text-left transition ${
-                    deliveryType === 'mill_pickup'
+                  className={`flex items-start gap-3 rounded-2xl border p-4 text-left transition ${deliveryType === 'mill_pickup'
                       ? 'border-crimson-600 bg-crimson-600/5'
                       : 'border-obsidian-700/15 bg-[#FBF6EC]'
-                  }`}
+                    }`}
                 >
                   <MapPin className="mt-0.5 h-5 w-5 text-crimson-600" />
                   <div>
